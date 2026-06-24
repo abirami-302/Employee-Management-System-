@@ -2,7 +2,6 @@ package in.kce.main;
 
 import java.util.ArrayList;
 import java.util.Scanner;
-
 import in.kce.bean.Employee;
 import in.kce.service.EmployeeService;
 
@@ -19,10 +18,7 @@ public class TestEmployee {
 		System.out.println("5.Delete Employee");
 		System.out.println("6.Exit");
 		System.out.print("Enter Option : ");
-		
-
 			int option = scanner.nextInt();
-
 			EmployeeService employeeService = new EmployeeService();
 			switch(option) {
 	     	case 1:
@@ -40,6 +36,7 @@ public class TestEmployee {
 				} else {
 					System.out.println("Employee Not Saved");
 				}
+				System.out.println();
 				break;
 
 			case 2:
@@ -57,6 +54,7 @@ public class TestEmployee {
 				} else {
 					System.out.println("Employee is Not Updated");
 				}
+				System.out.println();
 				break;
 
 			case 3:
@@ -70,6 +68,7 @@ public class TestEmployee {
 				} else {
 					System.out.println("Employee Not Found");
 				}
+				System.out.println();
 				break;
 
 			case 4:
@@ -77,6 +76,7 @@ public class TestEmployee {
 				for(Employee emp : employeeList) {
 					System.out.println(emp.getEmpId() + " " + emp.getEmpName() + " " + emp.getDesignation());
 				}
+				System.out.println();
 				break;
 
 			case 5:
@@ -88,6 +88,7 @@ public class TestEmployee {
 				} else {
 					System.out.println("Employee Not Found");
 				}
+				System.out.println();
 				break;
 				
 			case 6:
@@ -96,6 +97,7 @@ public class TestEmployee {
 
 			default:
 				System.out.println("Invalid Option");
+				System.out.println();
 			}
 		}
 	}
