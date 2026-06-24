@@ -6,7 +6,6 @@ import in.kce.bean.Employee;
 import in.kce.service.EmployeeService;
 
 public class TestEmployee {
-
 	public static void main(String[] args) {
 		while(true) {
 		Scanner scanner = new Scanner(System.in);
